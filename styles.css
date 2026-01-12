@@ -23,6 +23,7 @@ body{
     overflow: hidden;
 }
 
+/*Header design with little paws on it*/
 .headerContainer::before {
     content: '';
     position: absolute;
@@ -77,6 +78,7 @@ body{
     color: #000;
 }
 
+/*Date shown in the post*/
 .headerPost::after{
     content: attr(data-date);
     color: #999;
