@@ -1,0 +1,90 @@
+*{
+    margin: 0; 
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e0e0e0;
+    padding: 20px;
+}
+
+.container{
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.headerContainer{
+    background-color: #000;
+    padding: 30px;
+    margin-bottom: 40px;
+}
+
+.headerContainer h1{
+    color: white;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.containerFeed{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.post1, .post2, .post3, .post4, .post5, .post6, .post7, .post8{
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.headerPost{
+    padding: 20px;
+    border-bottom: 1px solid #e0e0e0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.headerPost h3{
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #000;
+}
+
+.headerPost::after{
+    content: attr(data-date);
+    color: #999;
+    font-size: 0.9rem;
+    font-weight: normal;
+}
+
+.photoPost{
+    width: 100%;
+    background-color: #f5f5f5;
+    aspect-ratio: 1/1;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.photoPost img{
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.captionPost{
+    padding: 20px;
+}
+
+.captionPost p{
+    color: #333;
+    line-height: 1.6;
+    font-size: 1.5rem;
+}
+
